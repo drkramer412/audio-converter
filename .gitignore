@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+audio-converter.tar
+audio_test_samples/
+.DS_Store
